@@ -1,0 +1,22 @@
+{
+  "name": "aqa-4-wdio",
+  "type": "module",
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/dotenv": "^6.1.1",
+    "@wdio/allure-reporter": "^9.20.0",
+    "@wdio/cli": "^9.20.1",
+    "@wdio/local-runner": "^9.20.1",
+    "@wdio/mocha-framework": "^9.20.1",
+    "@wdio/spec-reporter": "^9.20.0"
+  },
+  "scripts": {
+    "test:ui": "wdio run ./wdio.conf.ts",
+    "report:generate": "allure generate allure-results -o allure-report --clean",
+    "report:open": "npm run report:generate && allure open allure-report"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3"
+  }
+}

@@ -1,0 +1,15 @@
+import { RawAxiosResponseHeaders, AxiosResponseHeaders } from "axios";
+
+export interface IRequestOptions {
+  baseURL: string;
+  url: string;
+  method: "get" | "post" | "put" | "delete";
+  data?: object;
+  headers?: Record<string, string>;
+}
+
+export interface IResponse<T> {
+  status: number;
+  headers: RawAxiosResponseHeaders | AxiosResponseHeaders;
+  body: T;
+}
